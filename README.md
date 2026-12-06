@@ -15,6 +15,19 @@ Ejecuta el script principal desde la raíz del proyecto para iniciar una sesión
 python run.py
 ```
 
+## Controles del menú
+
+| Tecla | Acción |
+| --- | --- |
+| `↑` / `↓` | Elegir modo. También puedes pulsar `1`, `2` o `3` para iniciarlo directamente. |
+| `←` / `→` | Ajustar la duración (`15s` / `30s` / `60s`) o la cantidad de palabras (`15` / `25` / `50`). |
+| `L` | Cambiar el idioma (español / inglés). |
+| `B` | Alternar el uso de Backspace (permitido / estricto). |
+| `H` | Ver el historial guardado. |
+| `Enter` | Empezar. |
+| `Tab` / `Ctrl+R` (en un test) | Reiniciar. |
+| `Esc` | Volver o salir. |
+
 ## Opciones de ejecución
 
 Personaliza tu práctica utilizando los siguientes argumentos desde la terminal:
